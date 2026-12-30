@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Explore Om Vaghasiya's agent workflows, evaluation tools, execution traces, and integration boundaries in one inspectable operations hub." />
+    <meta name="theme-color" content="#07110f" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <title>Agent Operations Hub · Om Vaghasiya</title>
+    <link rel="stylesheet" href="styles.css?v=1" />
+    <script type="module" src="app.js?v=1"></script>
+    <script src="../widget.js?v=1" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#workspace">Skip to agent workspace</a>
+    <div class="ambient ambient-one" aria-hidden="true"></div>
+    <div class="ambient ambient-two" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <a class="brand" href="../index.html" aria-label="Back to Om Vaghasiya portfolio">
+        <span class="brand-mark">OV</span>
+        <span>AGENT OPERATIONS</span>
+      </a>
+      <div class="topbar-actions">
+        <div class="language-switcher" role="group" aria-label="Language">
+          <button type="button" class="language-button is-active" data-language="en" aria-pressed="true">EN</button>
+          <span>/</span>
+          <button type="button" class="language-button" data-language="de" aria-pressed="false">DE</button>
+        </div>
+        <a class="back-link" href="../index.html"><span data-copy="back">Portfolio</span> <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span><span data-copy="eyebrow">INSPECTABLE AI WORKFLOWS · PUBLIC LAB</span></p>
+          <h1 id="page-title" data-copy="title">A control room for<br /><em>the agents I build.</em></h1>
+          <p class="hero-description" data-copy="intro">Four small systems, shown with their tools, decisions, evidence, and limits. This is a portfolio lab—not a claim that they run inside a real company.</p>
+        </div>
+        <div class="hero-status" aria-label="Hub summary">
+          <div><span data-copy="systemsLabel">SYSTEMS</span><strong>04</strong></div>
+          <div><span data-copy="publicLabel">PUBLIC DEMOS</span><strong>04</strong></div>
+          <div><span data-copy="claimsLabel">HIDDEN CLAIMS</span><strong>00</strong></div>
+        </div>
+      </section>
+
+      <section class="workspace" id="workspace" aria-labelledby="workspace-title">
+        <div class="workspace-heading">
+          <div><span class="section-index">01</span><p data-copy="workspaceKicker">AGENT REGISTRY</p></div>
+          <h2 id="workspace-title" data-copy="workspaceTitle">Select a system.<br /><em>Follow one run.</em></h2>
+        </div>
+
+        <div class="control-grid">
+          <nav class="registry" aria-label="Agent registry">
+            <div class="panel-label"><span data-copy="registryLabel">REGISTERED SYSTEMS</span><span>04</span></div>
+            <div id="agent-list" class="agent-list"></div>
+          </nav>
+
+          <article class="agent-detail" aria-live="polite">
+            <div class="agent-heading">
+              <div>
+                <p id="agent-id" class="agent-id"></p>
+                <h3 id="agent-name"></h3>
+              </div>
+              <span id="agent-status" class="status-badge"></span>
+            </div>
+            <p id="agent-summary" class="agent-summary"></p>
+            <div class="detail-pairs">
+              <div><span data-copy="purposeLabel">PURPOSE</span><p id="agent-purpose"></p></div>
+              <div><span data-copy="boundaryLabel">BOUNDARY</span><p id="agent-boundary"></p></div>
+            </div>
+            <div class="tool-row" id="agent-tools" aria-label="Technologies"></div>
+            <div class="agent-links">
+              <a id="agent-demo" class="primary-link" href="#"><span data-copy="openDemo">Open project</span> <span aria-hidden="true">↗</span></a>
+              <a id="agent-code" href="#" target="_blank" rel="noopener noreferrer"><span data-copy="inspectCode">Inspect code</span> <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <aside class="run-panel" aria-labelledby="run-title">
+            <div class="panel-label"><span data-copy="traceLabel">EXAMPLE EXECUTION</span><span id="run-state">READY</span></div>
+            <h3 id="run-title" data-copy="runTitle">Trace the decision</h3>
+            <p id="run-prompt" class="run-prompt"></p>
+            <ol id="trace-list" class="trace-list"></ol>
+            <div id="run-result" class="run-result" aria-live="polite"></div>
+            <button id="run-button" class="run-button" type="button"><span data-copy="runButton">Replay example</span><span aria-hidden="true">→</span></button>
+          </aside>
+        </div>
+      </section>
+
+      <section class="signals" aria-labelledby="signals-title">
+        <div class="section-heading">
+          <div><span class="section-index">02</span><p data-copy="signalsKicker">EVIDENCE, NOT DECORATION</p></div>
+          <h2 id="signals-title" data-copy="signalsTitle">What makes these<br /><em>inspectable.</em></h2>
+        </div>
+        <div class="signal-grid">
+          <article><span class="signal-number">01</span><h3 data-copy="signalOneTitle">Visible routes</h3><p data-copy="signalOneText">The support workflow shows whether it answered, abstained, or sent a question to a person.</p></article>
+          <article><span class="signal-number">02</span><h3 data-copy="signalTwoTitle">Linked evidence</h3><p data-copy="signalTwoText">Document-search results point back to the exact public PDF pages behind them.</p></article>
+          <article><span class="signal-number">03</span><h3 data-copy="signalThreeTitle">Failure fixtures</h3><p data-copy="signalThreeText">The trace evaluator includes intentional failures instead of showing only successful runs.</p></article>
+          <article><span class="signal-number">04</span><h3 data-copy="signalFourTitle">Explicit boundaries</h3><p data-copy="signalFourText">Every system states what is live, deterministic, local, model-assisted, or still planned.</p></article>
+        </div>
+      </section>
+
+      <section class="architecture" aria-labelledby="architecture-title">
+        <div class="section-heading">
+          <div><span class="section-index">03</span><p data-copy="architectureKicker">SYSTEM MAP</p></div>
+          <h2 id="architecture-title" data-copy="architectureTitle">Different tools.<br /><em>One operating model.</em></h2>
+        </div>
+        <div class="architecture-map" aria-label="Agent system architecture">
+          <div class="map-node input-node"><span>01</span><strong data-copy="mapInput">REQUEST</strong><small data-copy="mapInputNote">bounded input</small></div>
+          <span class="map-arrow" aria-hidden="true">→</span>
+          <div class="map-stack">
+            <div class="map-node"><span>02A</span><strong>LANGGRAPH</strong><small data-copy="mapRoute">route &amp; state</small></div>
+            <div class="map-node"><span>02B</span><strong>RETRIEVAL</strong><small data-copy="mapEvidence">evidence first</small></div>
+            <div class="map-node"><span>02C</span><strong>GEMINI</strong><small data-copy="mapOptional">optional answer</small></div>
+          </div>
+          <span class="map-arrow" aria-hidden="true">→</span>
+          <div class="map-node output-node"><span>03</span><strong data-copy="mapOutput">OBSERVED RESULT</strong><small data-copy="mapOutputNote">trace, citation, or handoff</small></div>
+          <span class="map-arrow" aria-hidden="true">→</span>
+          <div class="map-node audit-node"><span>04</span><strong data-copy="mapAudit">EVALUATION</strong><small data-copy="mapAuditNote">tests &amp; contract checks</small></div>
+        </div>
+        <div class="integration-strip">
+          <div><span class="integration-state connected" data-copy="connected">CONNECTED</span><strong>n8n</strong><p data-copy="n8nText">A locally executed workflow calls the Support Agent API.</p></div>
+          <div><span class="integration-state verified" data-copy="verified">VERIFIED</span><strong>GitHub Actions + Docker</strong><p data-copy="ciText">Trace Inspector checks, container builds, and security scanning run in CI.</p></div>
+          <div><span class="integration-state planned" data-copy="planned">PLANNED · NOT BUILT</span><strong>Power Automate</strong><p data-copy="powerText">A future connector exercise; not presented as current experience.</p></div>
+        </div>
+      </section>
+
+      <section class="production" aria-labelledby="production-title">
+        <div>
+          <p class="eyebrow" data-copy="productionKicker">FROM PROTOTYPE TO PRODUCTION</p>
+          <h2 id="production-title" data-copy="productionTitle">The dashboard is the easy part.<br /><em>Operations are the work.</em></h2>
+        </div>
+        <div class="production-checklist">
+          <div><span>01</span><p data-copy="productionOne">Authentication, access control, and secret management</p></div>
+          <div><span>02</span><p data-copy="productionTwo">Rate limits, queues, retries, and idempotent actions</p></div>
+          <div><span>03</span><p data-copy="productionThree">Monitoring, service objectives, alerts, and tested rollback</p></div>
+          <div><span>04</span><p data-copy="productionFour">Representative evaluations and human approval for risky actions</p></div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div><span>OM VAGHASIYA</span><strong data-copy="footerTitle">Agent Operations Hub</strong></div>
+      <p data-copy="footerText">Built as an honest map of working demos, local prototypes, and next experiments.</p>
+      <a href="../index.html"><span data-copy="backPortfolio">Back to portfolio</span> <span aria-hidden="true">↗</span></a>
+    </footer>
+  </body>
+</html>
